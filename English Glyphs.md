@@ -31,10 +31,10 @@ Ready-to-paste name generators for an English/British-flavoured culture. Rather 
 ## Clan Names
 
 ```
-5f_0f_13ff2|0:blessed feared godly greater wicked;1:ash axe bear beast blood cloud devil fire gold hawk lion moon oak river sand sea silver spider star stone sun sword thunder tiger war wish wolf;2:army banes bourne chiefs clan fathers fighters folk followers hold horde kin kindred warriors worshipers wyrm;3:cry fear praise shy son terror;4:blessed cursed evil feared formidable foul glorious godly greater true unstoppable victorious wicked wise;5:the
+5f_0f_13ff2|0:ancient blessed dark doomed dread fallen feared fierce godly golden greater grim holy iron mighty noble proud sacred savage storm undying vengeful wicked wild worthy;1:ash axe bear beast blood boar cloud devil eagle elk falcon fire flame frost gold hawk hound ice lion moon night oak owl raven river sand sea serpent shield silver snake spear spider star steel stone sun sword thunder tiger viper war wind wish wolf;2:army banes bourne brethren chiefs clan fathers fighters folk followers guard hold horde host kin kindred kinsmen legion people sept warband warriors watch worshipers wyrm;3:cry curse fear glory grace guile omen praise scorn shy son terror;4:ashen blessed bold cursed dire evil feared forsaken formidable foul glorious godly greater immortal relentless true unbroken unstoppable unyielding victorious wicked wise;5:the
 ```
 
-**Examples:** Wolfclan, Bearkin, The Wicked Bearhorde, Tigersonwarriors
+**Examples:** Wolfclan, Bearkin, The Wicked Bearhorde, Tigersonwarriors, Frostclan, The Iron Ravenhold, Vipersonfighters
 
 ## Village Names
 
